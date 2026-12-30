@@ -1,12 +1,33 @@
-# 👀 Oh hello!
+# p.s.[0]
 
-Karthikeyan (Noah, alter ego) here, full-stack developer & a designer. I love building clean & performant web, app experiences. Code, design, motion, whatever it takes to bring ideas to life.
+karthikeyan (alter ego, noah),
+designer+engineer.
 
-  - Founder & Developer of [SidebyMe](https://sideby.me/), working on a real-time distributed collaboration infrastructure.
-  - I've recently worked on [Seconds](https://seconds.me), building a full-stack webrtc powered video-calling web application.
-  - Proficient in Typescript, React, Nextjs, Expo & integrating real-time tech like WebRTC & websockets.
-  - Currently focusing on DSA & Cybersecurity.
+## who:
 
-> Looking for freelance, remote, or full-time roles. Just say hello on my socials, don't be shy!
+i like building stuff for myself. code, design, animate - whatever it takes to bring them to life. if you're here to stalk:
 
-📫 Reach me: [noah@brkn.me](mailto:noah@brkn.me) • [Portfolio](https://brkn.me)
+## project[1]: [sideby](https://sideby.link/)
+
+watch parties to ditch discord calls. goal is to eliminate screen sharing once and for all.
+
+## project[2]: [labelore](https://github.com/whonoahexe/labelore)
+
+nobody's reading `32-07-SUMMARY.md` for fun. so this turns the spec docs into something worth looking at.
+
+## project[3]: [obsigit](https://github.com/whonoahexe/obsigit)
+
+this merges your obsidian notes like a civilised person, instead of leaving `note (conflict) (2) FINAL.md`.
+
+## project[4]: [duet](https://github.com/whonoahexe/duet)
+
+a chat app with a maximum userbase of two.
+
+## todo:
+
+- finish one side project before starting the next.
+- ~~finish one side project before starting the next.~~
+
+## feedback:
+
+[noah@brkn.me](mailto:noah@brkn.me) (or) [brkn.me](https://brkn.me)
